@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<application-state>
+  <context id="">
+    <application id="gnome-wifi-panel.desktop" score="0" last-seen="0"/>
+    <application id="org.gnome.Settings.desktop" score="23010" last-seen="1773752406"/>
+    <application id="apport-gtk.desktop" score="0" last-seen="1773591359"/>
+  </context>
+</application-state>

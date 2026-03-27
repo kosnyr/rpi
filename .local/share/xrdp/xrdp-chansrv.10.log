@@ -1,0 +1,112 @@
+[20260311-13:41:07] [INFO ] Socket 12: AF_UNIX connection received
+[20260311-13:41:09] [INFO ] sound_process_output_format:
+[20260311-13:41:09] [INFO ]       wFormatNo       0
+[20260311-13:41:09] [INFO ]       wFormatTag      WAVE_FORMAT_PCM
+[20260311-13:41:09] [INFO ]       nChannels       2
+[20260311-13:41:09] [INFO ]       nSamplesPerSec  44100
+[20260311-13:41:09] [INFO ]       nAvgBytesPerSec 176400
+[20260311-13:41:09] [INFO ]       nBlockAlign     4
+[20260311-13:41:09] [INFO ]       wBitsPerSample  16
+[20260311-13:41:09] [INFO ]       cbSize          0
+[20260311-13:41:09] [INFO ] sound_process_output_format:
+[20260311-13:41:09] [INFO ]       wFormatNo       1
+[20260311-13:41:09] [INFO ]       wFormatTag      WAVE_FORMAT_PCM
+[20260311-13:41:09] [INFO ]       nChannels       2
+[20260311-13:41:09] [INFO ]       nSamplesPerSec  22050
+[20260311-13:41:09] [INFO ]       nAvgBytesPerSec 88200
+[20260311-13:41:09] [INFO ]       nBlockAlign     4
+[20260311-13:41:09] [INFO ]       wBitsPerSample  16
+[20260311-13:41:09] [INFO ]       cbSize          0
+[20260311-13:41:09] [INFO ] sound_process_training: round trip time 7
+[20260311-13:41:09] [INFO ] Detected remote smartcard 'SCARD'
+[20260311-13:41:09] [INFO ] Detected remote printer 'PRN2' (not supported)
+[20260311-13:41:09] [INFO ] Detected remote printer 'PRN3' (not supported)
+[20260311-13:57:01] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:58:50] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:50] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:58:50] [ERROR] clipboard_event_selection_request: unknown target TEXT
+[20260311-13:58:50] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:50] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:58:53] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:53] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:58:53] [ERROR] clipboard_event_selection_request: unknown target TEXT
+[20260311-13:58:53] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:53] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:58:54] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:54] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:58:54] [ERROR] clipboard_event_selection_request: unknown target TEXT
+[20260311-13:58:54] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:54] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:58:54] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:54] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:58:54] [ERROR] clipboard_event_selection_request: unknown target TEXT
+[20260311-13:58:54] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:58:54] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:13] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:13] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:13] [ERROR] clipboard_event_selection_request: unknown target TEXT
+[20260311-13:59:13] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:13] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:18] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:18] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:18] [ERROR] clipboard_event_selection_request: unknown target TEXT
+[20260311-13:59:18] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:18] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:19] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:19] [ERROR] clipboard_event_selection_request: unknown target TEXT
+[20260311-13:59:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:19] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:51] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:51] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:51] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:51] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:58] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:58] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:58] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:58] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:59] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:59] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:59] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:59] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:59] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:59] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:59] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:59] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:59] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-13:59:59] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:59] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-13:59:59] [ERROR] Received malformed Unicode paste text from client
+[20260311-13:59:59] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:00] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:00] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:00] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:10] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:11] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:11] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:11] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:11] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:11] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:11] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:11] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:11] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:19] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:19] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:19] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:19] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:19] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
+[20260311-14:00:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:19] [ERROR] clipboard_event_selection_request: unknown target COMPOUND_TEXT
+[20260311-14:00:19] [ERROR] Received malformed Unicode paste text from client
+[20260311-14:00:54] [ERROR] clipboard_event_selection_request: unknown target text/plain;charset=utf-8
